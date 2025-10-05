@@ -1,0 +1,17 @@
+name: Test Email Step
+
+on:
+  push:
+    branches:
+      - main   # Trigger on push to main
+  workflow_dispatch: # Manual trigger option
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: 24f2008913@ds.study.iitm.ac.in
+        run: echo "Hello, GitHub Actions!"
